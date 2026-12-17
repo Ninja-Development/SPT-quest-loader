@@ -12,6 +12,10 @@ a new mod's folder as `CLAUDE.md`. Fill in the Project section first, then follo
   raid's map with the extraction points the player can use in this raid.
 - **Maps:** tarkov-dev-svg-maps, CC BY-NC-SA 4.0 (see `CREDITS.md`). No picture for Labs, Labyrinth or Icebreaker: the bottom block shows "No map found".
 - **Decided:** tasks start closed and expand only when clicked. No "all open" fallback.
+- **Decided:** "any map" tasks stay in the list, at the bottom, with an "Any map" chip.
+- **Decided:** Ctrl + Shift + Z (changeable in F12) shows and hides the task list in raid. The loading screen says so.
+  Esc also closes the list. While the list is open, Esc should close only the list, not open the game menu.
+  Do not use BepInEx `KeyboardShortcut.IsDown()` alone: it can fail while other keys (such as movement) are held.
 - **Testing:** SPT is on another PC. Nothing here has run in game.
 - **Target:** SPT 4.1.x (to be tested on 4.1.6), Unity 2022.3 Mono, BepInEx 5, `netstandard2.1`
 - **Repository:** https://github.com/Ninja-Development/SPT-quest-loader

@@ -26,5 +26,12 @@ public class TaskListTests
         Assert.Single(Names(raidLocation, Task("t", taskLocation)));
 
     [Fact]
+    public void Only_anywhere_tasks_are_tagged()
+    {
+        Assert.Equal("Any map", Task("t", "any").Tag);
+        Assert.Null(Task("t", "bigmap").Tag);
+    }
+
+    [Fact]
     public void Tasks_start_closed() => Assert.False(Task("t", "any").Expanded);
 }
