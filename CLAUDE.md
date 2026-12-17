@@ -16,6 +16,9 @@ a new mod's folder as `CLAUDE.md`. Fill in the Project section first, then follo
 - **Decided:** Ctrl + Shift + Z (changeable in F12) shows and hides the task list in raid. The loading screen says so.
   Esc also closes the list. While the list is open, Esc should close only the list, not open the game menu.
   Do not use BepInEx `KeyboardShortcut.IsDown()` alone: it can fail while other keys (such as movement) are held.
+- **Decided:** the in-raid view has two tabs: tasks, and the map with the player's extracts (same map as the loading
+  screen). It reopens on the last tab used. The loading screen keeps its map block.
+- **Unknown:** when the game decides the extracts during loading. Find it in the game code, then time it in game.
 - **Testing:** SPT is on another PC. Nothing here has run in game.
 - **Target:** SPT 4.1.x (to be tested on 4.1.6), Unity 2022.3 Mono, BepInEx 5, `netstandard2.1`
 - **Repository:** https://github.com/Ninja-Development/SPT-quest-loader
